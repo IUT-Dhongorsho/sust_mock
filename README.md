@@ -1,4 +1,4 @@
-# s
+# SUST Mock
 
 To install dependencies:
 
